@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PersonaAI - Your AI-Powered Digital Twin</title>
+    <!-- Google Fonts & Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+    <link rel="stylesheet" href="/frontend/style.css">
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="sidebar-brand">
+                <div class="brand-logo">
+                    <span class="material-symbols-outlined logo-icon">ac_unit</span>
+                    <span class="logo-text">Persona<span class="gradient-text">AI</span></span>
+                </div>
+                <span class="sidebar-subtitle">Your Digital Twin</span>
+            </div>
+
+            <nav class="sidebar-nav">
+                <a href="#home" class="nav-item active" id="nav-home" data-page="home">
+                    <span class="material-symbols-outlined">home</span>
+                    <span>Home</span>
+                </a>
+                <a href="#upload" class="nav-item" id="nav-upload" data-page="upload">
+                    <span class="material-symbols-outlined">upload_file</span>
+                    <span>Upload Profile</span>
+                    <span class="badge badge-success" id="upload-badge" style="display: none;">Ready</span>
+                </a>
+                <a href="#chat" class="nav-item" id="nav-chat" data-page="chat">
+                    <span class="material-symbols-outlined">forum</span>
+                    <span>PersonaAI Chat</span>
+                </a>
+                <div class="nav-separator">Features</div>
+                <a href="#project-explainer" class="nav-item" id="nav-project-explainer" data-page="coming-soon"
+                    data-title="Project Explainer">
+                    <span class="material-symbols-outlined">explaining_skills</span>
+                    <span>Project Explainer</span>
+                </a>
+                <a href="#interview-simulator" class="nav-item" id="nav-interview-simulator" data-page="coming-soon"
+                    data-title="Interview Simulator">
+                    <span class="material-symbols-outlined">sports_esports</span>
+                    <span>Interview Simulator</span>
+                </a>
+                <a href="#career-advisor" class="nav-item" id="nav-career-advisor" data-page="coming-soon"
+                    data-title="Career Advisor">
+                    <span class="material-symbols-outlined">work</span>
+                    <span>Career Advisor</span>
+                </a>
+                <a href="#linkedin-generator" class="nav-item" id="nav-linkedin-generator" data-page="coming-soon"
+                    data-title="LinkedIn Generator">
+                    <span class="material-symbols-outlined">article</span>
+                    <span>LinkedIn Generator</span>
+                </a>
+            </nav>
+
+            <div class="sidebar-footer">
+                <div class="twin-status">
+                    <div class="status-indicator offline" id="status-dot"></div>
+                    <span id="status-text">Twin Status: Inactive</span>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <!-- Header -->
+            <header class="app-header">
+                <button class="menu-toggle-btn" id="menuToggleBtn">
+                    <span class="material-symbols-outlined">menu</span>
+                </button>
+                <div class="header-title-area">
+                    <h1 class="header-title">PersonaAI</h1>
+                    <p class="header-subtitle">Your AI-Powered Digital Twin</p>
+                </div>
+                <div class="header-actions">
+                    <div class="profile-pill" id="profile-status-pill">
+                        <span class="material-symbols-outlined">account_circle</span>
+                        <span id="pill-text">No Profile</span>
+                    </div>
+                </div>
+            </header>
+
+            <div class="content-body">
+                <!-- Page: Home -->
+                <section id="page-home" class="page-section active">
+                    <div class="hero-section">
+                        <h2 class="hero-title">Meet Your <span class="gradient-text">Digital Clone</span></h2>
+                        <p class="hero-desc">
+                            PersonaAI transforms your resume, projects, and skills into an interactive digital twin.
+                            Upload your professional background to simulate interviews, analyze career paths, or let
+                            others chat directly with your digital persona.
+                        </p>
+                        <div class="hero-actions">
+                            <button class="btn btn-primary" id="btn-get-started">
+                                <span class="material-symbols-outlined">rocket_launch</span>
+                                Get Started
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="features-grid">
+                        <div class="feature-card clickable" id="card-upload">
+                            <div class="card-icon-wrapper">
+                                <span class="material-symbols-outlined">upload_file</span>
+                            </div>
+                            <h3>Upload Profile</h3>
+                            <p>Import your PDF or DOCX resume to train your AI Twin.</p>
+                            <span class="card-action-link">Configure now →</span>
+                        </div>
+                        <div class="feature-card clickable" id="card-chat">
+                            <div class="card-icon-wrapper">
+                                <span class="material-symbols-outlined">forum</span>
+                            </div>
+                            <h3>PersonaAI Chat</h3>
+                            <p>Have an interactive dialogue with your AI-powered twin.</p>
+                            <span class="card-action-link">Chat now →</span>
+                        </div>
+                        <div class="feature-card">
+                            <div class="card-icon-wrapper locked">
+                                <span class="material-symbols-outlined">explaining_skills</span>
+                            </div>
+                            <h3>Project Explainer</h3>
+                            <p>Break down complex GitHub projects and achievements.</p>
+                            <span class="coming-soon-tag">Coming Soon</span>
+                        </div>
+                        <div class="feature-card">
+                            <div class="card-icon-wrapper locked">
+                                <span class="material-symbols-outlined">sports_esports</span>
+                            </div>
+                            <h3>Interview Simulator</h3>
+                            <p>Practice realistic, personalized behavior-based HR interviews.</p>
+                            <span class="coming-soon-tag">Coming Soon</span>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Page: Upload Profile -->
+                <section id="page-upload" class="page-section">
+                    <div class="section-header">
+                        <h2>Train Your Digital Twin</h2>
+                        <p>Upload your professional profile to generate your AI twin. Supported formats: PDF, DOCX.</p>
+                    </div>
+
+                    <div class="upload-container">
+                        <div class="upload-dropzone" id="dropzone">
+                            <span class="material-symbols-outlined dropzone-icon">cloud_upload</span>
+                            <p class="dropzone-text">Drag & drop your resume file here, or <span class="browse-link"
+                                    id="browse-trigger">browse</span></p>
+                            <span class="dropzone-subtext">Supports PDF and DOCX (Max 10MB)</span>
+                            <input type="file" id="fileInput" accept=".pdf,.docx" style="display: none;">
+                        </div>
+
+                        <!-- Selected File Status Card -->
+                        <div class="selected-file-card" id="fileCard" style="display: none;">
+                            <div class="file-info">
+                                <span class="material-symbols-outlined file-icon">description</span>
+                                <div class="file-details">
+                                    <span class="file-name" id="fileNameText">resume.pdf</span>
+                                    <span class="file-size" id="fileSizeText">2.4 MB</span>
+                                </div>
+                            </div>
+                            <button class="btn-icon" id="removeFileBtn">
+                                <span class="material-symbols-outlined">close</span>
+                            </button>
+                        </div>
+
+                        <div class="upload-actions">
+                            <button class="btn btn-primary" id="uploadBtn" disabled>
+                                <span class="material-symbols-outlined">publish</span>
+                                Upload & Parse Profile
+                            </button>
+                        </div>
+
+                        <!-- Upload Status Messages -->
+                        <div class="upload-status-wrapper" id="uploadStatusWrapper" style="display: none;">
+                            <div class="status-loader" id="statusLoader" style="display: none;">
+                                <div class="spinner"></div>
+                                <span>Extracting details and feeding the model...</span>
+                            </div>
+                            <div class="status-alert" id="statusAlert">
+                                <span class="material-symbols-outlined alert-icon" id="statusAlertIcon">info</span>
+                                <span class="alert-message" id="statusMessage">No upload in progress.</span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Page: PersonaAI Chat -->
+                <section id="page-chat" class="page-section">
+                    <!-- Locked/Overlay View -->
+                    <div class="chat-locked-overlay" id="chatLockedOverlay">
+                        <div class="locked-content">
+                            <span class="material-symbols-outlined lock-icon">lock_person</span>
+                            <h3>Chat is Locked</h3>
+                            <p>Please upload your profile first to initialize your AI Digital Twin.</p>
+                            <button class="btn btn-primary" id="btn-unlock-chat">
+                                <span class="material-symbols-outlined">upload_file</span>
+                                Go to Upload
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Functional Chat Interface -->
+                    <div class="chat-wrapper">
+                        <div class="chat-history-container" id="chatHistory">
+                            <div class="chat-bubble bot-message">
+                                <div class="bubble-avatar">AI</div>
+                                <div class="bubble-content">
+                                    <p>Hello! I am your AI Digital Twin. I've parsed your profile and I'm ready to
+                                        represent you. What would you like to know or ask about me?</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Suggested Questions -->
+                        <div class="chat-suggestions">
+                            <span class="suggestions-label">Suggested:</span>
+                            <div class="suggestions-list" id="suggestionsList">
+                                <button class="suggestion-chip">Tell me about yourself.</button>
+                                <button class="suggestion-chip">Explain my project.</button>
+                                <button class="suggestion-chip">What are my technical skills?</button>
+                                <button class="suggestion-chip">Why should a company hire me?</button>
+                                <button class="suggestion-chip">Generate my LinkedIn summary.</button>
+                            </div>
+                        </div>
+
+                        <!-- Chat Input Box -->
+                        <div class="chat-input-wrapper">
+                            <input type="text" id="chatInput"
+                                placeholder="Ask your digital twin a question (e.g. 'What are my core strengths?')..."
+                                autocomplete="off">
+                            <button class="btn-chat-send" id="sendBtn">
+                                <span class="material-symbols-outlined">send</span>
+                            </button>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Page: Coming Soon -->
+                <section id="page-coming-soon" class="page-section">
+                    <div class="coming-soon-container">
+                        <span class="material-symbols-outlined clock-icon">hourglass_empty</span>
+                        <h2 id="coming-soon-title">Feature Name</h2>
+                        <p>We are currently building this capability to enhance your AI Digital Twin experience. Stay
+                            tuned!</p>
+                        <button class="btn btn-secondary" id="btn-coming-soon-home">
+                            <span class="material-symbols-outlined">arrow_back</span>
+                            Back to Home
+                        </button>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+
+    <script src="/frontend/app.js"></script>
+</body>
+
+</html>
